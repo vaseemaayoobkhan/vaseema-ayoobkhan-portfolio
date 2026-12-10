@@ -1,6 +1,5 @@
 
 import { FaGithub, FaGooglePlay, FaApple } from "react-icons/fa";
-import { FiExternalLink } from "react-icons/fi";
 
 const projectsData = [
   {

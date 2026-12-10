@@ -1,4 +1,3 @@
-import { FaDownload } from "react-icons/fa";
 
 function About() {
   return (

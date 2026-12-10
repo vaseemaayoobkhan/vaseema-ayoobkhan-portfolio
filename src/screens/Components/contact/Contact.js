@@ -2,8 +2,6 @@ import {
   FaEnvelope,
   FaPhoneAlt,
   FaMapMarkerAlt,
-  FaLinkedin,
-  FaPaperPlane,
   FaHandshake
 } from "react-icons/fa";
 
